@@ -1,0 +1,23 @@
+# ===== 模型权重（太大，不进仓库；放到 GitHub Releases 或本地保存）=====
+*.pt
+*.pth
+
+# ===== 训练输出 / 脚本生成的结果 =====
+runs/
+nms_compare/
+
+# ===== 数据集（体积大，不进仓库）=====
+busi_yolo/
+*.zip
+
+# ===== Python 缓存 / 虚拟环境 =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
